@@ -10,4 +10,4 @@ COPY . .
 
 EXPOSE 5000
 
-CMD ["python", "run.py"]
+CMD ["python", "-m", "flask", "--app", "run", "run", "--host", "0.0.0.0", "--port", "5000"]
